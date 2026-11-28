@@ -56,7 +56,7 @@ Sou cofundador da Prospec, onde trabalhamos com criação de sites, landing page
 
 <div align="center">
   <a href="https://prospect-site-tan.vercel.app/">
-    <img src="https://prospect-site-tan.vercel.app/favicon.svg" alt="Logo da Prospec" width="150">
+    <img src="https://prospect-site-tan.vercel.app/favicon.svg" alt="Logo da Prospec" width="260">
   </a>
   <br>
   <strong><a href="https://prospect-site-tan.vercel.app/">Acessar o site oficial da Prospec</a></strong>
