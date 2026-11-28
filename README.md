@@ -126,7 +126,7 @@ Cursos e experiências práticas que fazem parte da minha jornada de aprendizado
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinizinkkk-ui&show_icons=true&rank_icon=github&theme=transparent&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinizinkkk-ui&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas">
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinizinkkk-ui&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade do GitHub">
+
 
 </div>
 
