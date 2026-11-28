@@ -94,10 +94,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 <a href="https://prospect-site-tan.vercel.app">
   <img src="assets/prospec-horizontal.svg" alt="Logo da Prospec" width="390">
 </a>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/estrela-mobile.svg">
-  <img src="assets/estrela-desktop.svg" alt="Prospect: sua estrela brilhando como nunca antes" width="1200">
-</picture>
+
 
 **Transformando ideias em experiências digitais.**
 
