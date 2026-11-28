@@ -1,8 +1,7 @@
 <table>
   <tr>
     <td width="150" align="center" valign="middle">
-      <img src="<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/637a7644-20bb-4d7c-b81b-51f5247830b5" />
-" alt="Símbolo da Escola do Futuro de Goiás" width="150" height="75" style="object-fit: cover; object-position: left top;">
+      <img src="https://github.com/user-attachments/assets/637a7644-20bb-4d7c-b81b-51f5247830b5" alt="Símbolo da Escola do Futuro de Goiás" width="125">
     </td>
     <td valign="middle">
       <h3>Estudante da Escola do Futuro do Estado de Goiás</h3>
