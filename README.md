@@ -92,7 +92,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 <div align="center">
 
 <a href="https://prospect-site-tan.vercel.app/">
-  <img src="https://raw.githubusercontent.com/viniciusleodev/viniciusleodev/main/assets/prospec-animated.svg" alt="Logo da Prospec" width="390">
+  <img src="https://raw.githubusercontent.com/vinizinkkk-ui/vinizinkkk-ui/main/assets/prospec-horizontal.svg" alt="Logo da Prospec" width="390">
 </a>
 
 **Transformando ideias em experiências digitais.**
