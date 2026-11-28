@@ -144,6 +144,6 @@ A **Digital Innovation One (DIO)** faz parte da minha jornada de aprendizado. En
 
 ### Construindo, aprendendo e evoluindo um projeto de cada vez.
 
-Obrigado por visitar meu GitHub!
+Seja muito bem-vindo ao meu perfil!
 
 </div>
