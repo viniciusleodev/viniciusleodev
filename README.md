@@ -9,13 +9,13 @@
 <br>
 
 <a href="https://github.com/vinizinkkk-ui">
-  <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GitHub-Vinicius%20Leonardo-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub de Vinicius Leonardo">
 </a>
 <a href="https://prospect-site-tan.vercel.app/">
-  <img src="https://img.shields.io/badge/Prospec-Solu%C3%A7%C3%B5es%20digitais-164E63?style=flat-square&logo=vercel&logoColor=white" alt="Prospec">
+  <img src="https://img.shields.io/badge/PROSPEC-Solu%C3%A7%C3%B5es%20Digitais-164E63?style=for-the-badge&logo=vercel&logoColor=white" alt="Prospec — Soluções Digitais">
 </a>
 <a href="https://www.dio.me/">
-  <img src="https://img.shields.io/badge/DIO-26%20certificados-2563EB?style=flat-square&logo=bookstack&logoColor=white" alt="DIO: 26 certificados">
+  <img src="https://img.shields.io/badge/DIO-26%20Certificados-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="26 certificados pela DIO">
 </a>
 
 </div>
