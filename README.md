@@ -55,10 +55,11 @@ Sistema acadêmico de gestão hospitalar, com foco na organização dos processo
 Sou cofundador da Prospec, onde trabalhamos com criação de sites, landing pages, sistemas e soluções digitais para negócios.
 
 <div align="center">
-  <a href="https://prospect-site-tan.vercel.app/">
-    <img src="https://prospect-site-tan.vercel.app/favicon.svg" alt="Logo da Prospec" width="260">
+  <a href="https://prospect-site-tan.vercel.app/" style="text-decoration:none;">
+    <img src="https://prospect-site-tan.vercel.app/favicon.svg" alt="Símbolo da Prospec" width="72" align="middle">
+    <span style="font-size:36px; font-weight:800; letter-spacing:3px; vertical-align:middle; margin-left:12px;">PROSPEC</span>
   </a>
-  <br>
+  <br><br>
   <strong><a href="https://prospect-site-tan.vercel.app/">Acessar o site oficial da Prospec</a></strong>
 </div>
 
