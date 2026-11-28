@@ -25,6 +25,16 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, onde desenvolvo meus 
 - Aprendendo sobre APIs, bancos de dados e integração de serviços.
 - Cofundador da **Prospec**, iniciativa voltada ao desenvolvimento de soluções digitais.
 
+## Linguagens dos principais projetos
+
+| Projeto | Linguagem |
+|---|---|
+| [Sentinela](https://github.com/vinizinkkk-ui/Sentinella) | HTML |
+| [AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak) | HTML |
+| [Podcast Manager](https://github.com/vinizinkkk-ui/podcast) | TypeScript |
+| [Fórmula 1](https://github.com/vinizinkkk-ui/formula-1) | TypeScript |
+| [Gerador de QR Code](https://github.com/vinizinkkk-ui/qr-code) | JavaScript |
+
 ## Tecnologias e ferramentas
 
 <div align="center">
