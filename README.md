@@ -87,7 +87,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 | [Fórmula 1](https://github.com/vinizinkkk-ui/formula-1) | TypeScript |
 | [Gerador de QR Code](https://github.com/vinizinkkk-ui/qr-code) | JavaScript |
 
-## Prospec
+## Prospect
 
 <div align="center">
 
