@@ -161,6 +161,7 @@ Também desenvolvo projetos práticos para explorar lógica de programação, in
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinizinkkk-ui&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinizinkkk-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas">
+  <img height="165" src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Programador animado trabalhando no computador">
 </div>
 
 ---
