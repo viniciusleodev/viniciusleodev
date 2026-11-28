@@ -25,6 +25,42 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, onde desenvolvo meus 
 - Aprendendo sobre APIs, bancos de dados e integração de serviços.
 - Cofundador da **Prospec**, iniciativa voltada ao desenvolvimento de soluções digitais.
 
+## Linguagens utilizadas nos repositórios
+
+Abaixo estão as linguagens principais identificadas pelo GitHub em cada repositório público. Em projetos com mais de uma linguagem, o GitHub pode destacar apenas a que ocupa a maior parte do código.
+
+| Repositório | Linguagem principal |
+|---|---|
+| [fabrica-sites](https://github.com/vinizinkkk-ui/fabrica-sites) | HTML |
+| [my-first-copilot](https://github.com/vinizinkkk-ui/my-first-copilot) | Não identificada |
+| [qr-code](https://github.com/vinizinkkk-ui/qr-code) | JavaScript |
+| [podcast](https://github.com/vinizinkkk-ui/podcast) | TypeScript |
+| [formula-1](https://github.com/vinizinkkk-ui/formula-1) | TypeScript |
+| [champios](https://github.com/vinizinkkk-ui/champios) | TypeScript |
+| [Sentinella](https://github.com/vinizinkkk-ui/Sentinella) | HTML |
+| [backend](https://github.com/vinizinkkk-ui/backend) | HTML |
+| [vinixin](https://github.com/vinizinkkk-ui/vinixin) | JavaScript |
+| [jogo-roleta-russa](https://github.com/vinizinkkk-ui/jogo-roleta-russa) | JavaScript |
+| [Teste-projeto-sentinela-hospital-HMV](https://github.com/vinizinkkk-ui/Teste-projeto-sentinela-hospital-HMV) | Não identificada |
+| [copacabana-](https://github.com/vinizinkkk-ui/copacabana-) | Não identificada |
+| [copacabana-2](https://github.com/vinizinkkk-ui/copacabana-2) | HTML |
+| [copacabana-3](https://github.com/vinizinkkk-ui/copacabana-3) | HTML |
+| [copacabana-4](https://github.com/vinizinkkk-ui/copacabana-4) | HTML |
+| [project-avak](https://github.com/vinizinkkk-ui/project-avak) | HTML |
+| [vista-mar](https://github.com/vinizinkkk-ui/vista-mar) | HTML |
+| [hospital](https://github.com/vinizinkkk-ui/hospital) | Não identificada |
+| [backend-main2](https://github.com/vinizinkkk-ui/backend-main2) | JavaScript |
+| [back-end-4](https://github.com/vinizinkkk-ui/back-end-4) | JavaScript |
+| [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) | HTML |
+| [habibs](https://github.com/vinizinkkk-ui/habibs) | Não identificada |
+| [habibs-2](https://github.com/vinizinkkk-ui/habibs-2) | HTML |
+| [luli](https://github.com/vinizinkkk-ui/luli) | HTML |
+| [habib](https://github.com/vinizinkkk-ui/habib) | HTML |
+| [projeto-sentinel-final](https://github.com/vinizinkkk-ui/projeto-sentinel-final) | TypeScript |
+| [Projeto-sentinela-final-atualizado](https://github.com/vinizinkkk-ui/Projeto-sentinela-final-atualizado) | JavaScript |
+
+---
+
 ## Tecnologias e ferramentas
 
 <div align="center">
