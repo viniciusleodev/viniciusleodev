@@ -12,17 +12,17 @@ Aprendendo na prática, construindo projetos e transformando ideias em soluçõe
 
 ---
 
-## 👋 Sobre mim
+##  Sobre mim
 
 Sou estudante de tecnologia e desenvolvimento, interessado em programação, inteligência artificial, desenvolvimento web e criação de sistemas. Gosto de aprender colocando a mão na massa: desenvolver projetos, testar funcionalidades e resolver problemas reais.
 
-- 💻 Estudando desenvolvimento front-end e back-end.
-- 🤖 Explorando IA generativa e ferramentas para desenvolvimento.
-- 🌐 Criando páginas, aplicações e sistemas web.
-- 🗄️ Aprendendo sobre APIs, bancos de dados e integração de serviços.
-- 🔐 Desenvolvendo conhecimentos sobre segurança e boas práticas.
+-  Estudando desenvolvimento front-end e back-end.
+-  Explorando IA generativa e ferramentas para desenvolvimento.
+-  Criando páginas, aplicações e sistemas web.
+-  Aprendendo sobre APIs, bancos de dados e integração de serviços.
+-  Desenvolvendo conhecimentos sobre segurança e boas práticas.
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
 
@@ -43,9 +43,9 @@ Sou estudante de tecnologia e desenvolvimento, interessado em programação, int
 
 *As tecnologias representam ferramentas que estudo, utilizo ou já explorei em projetos. Meu aprendizado está em evolução.*
 
-## 🚀 Projetos em destaque
+##  Projetos em destaque
 
-### 🏥 Projeto Sentinela — Sistema Hospitalar HMV
+###  Projeto Sentinela — Sistema Hospitalar HMV
 
 Sistema acadêmico de gestão hospitalar, com foco na organização dos processos e setores de um hospital.
 
@@ -58,7 +58,7 @@ Sistema acadêmico de gestão hospitalar, com foco na organização dos processo
 
 **Repositórios:** [Sentinella](https://github.com/vinizinkkk-ui/Sentinella) · [Projeto atualizado](https://github.com/vinizinkkk-ui/Projeto-sentinela-final-atualizado)
 
-### 🧭 Prospec — Soluções digitais
+###  Prospec — Soluções digitais
 
 Iniciativa de desenvolvimento de páginas, sites e sistemas para negócios.
 
@@ -67,13 +67,13 @@ Iniciativa de desenvolvimento de páginas, sites e sistemas para negócios.
 - Sistemas web e prototipação.
 - Estudos de prospecção, vendas e empreendedorismo.
 
-### 🏡 AVAK Imóveis — Site imobiliário
+###  AVAK Imóveis — Site imobiliário
 
 Página para apresentação de imóveis, com galeria, informações demonstrativas e contato pelo WhatsApp.
 
 **Repositório:** [project-avak](https://github.com/vinizinkkk-ui/project-avak)
 
-### 🎙️ Podcast Manager
+###  Podcast Manager
 
 Aplicação para organizar episódios de podcasts por categorias e permitir a busca por nome.
 
@@ -83,13 +83,13 @@ Aplicação para organizar episódios de podcasts por categorias e permitir a bu
 
 **Repositório:** [podcast](https://github.com/vinizinkkk-ui/podcast)
 
-### 🧩 Gerador de QR Code para e-commerce — DIO
+###  Gerador de QR Code para e-commerce — DIO
 
 Projeto de aprendizagem para criar uma ferramenta de geração de QR Codes usando Node.js e organização por dependências e módulos.
 
 **Repositório:** [qr-code](https://github.com/vinizinkkk-ui/qr-code)
 
-### 🤖 Meu Primeiro Copiloto — DIO
+###  Meu Primeiro Copiloto — DIO
 
 Projeto de exploração de diferentes modos de interação com um copiloto de programação:
 
@@ -101,7 +101,7 @@ Projeto de exploração de diferentes modos de interação com um copiloto de pr
 
 **Repositório:** [my-first-copilot](https://github.com/vinizinkkk-ui/my-first-copilot)
 
-### 🎮 Experimentos e outros projetos
+###  Experimentos e outros projetos
 
 Também desenvolvo projetos práticos para explorar lógica de programação, interfaces e aplicações web.
 
@@ -109,7 +109,7 @@ Também desenvolvo projetos práticos para explorar lógica de programação, in
 - [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) — projeto independente em HTML, CSS, JavaScript, Vite e Three.js.
 - [GREVAL](https://github.com/vinizinkkk-ui) — estudos de sistema para gestão esportiva.
 
-## 🎓 Estudos e projetos — DIO
+##  Estudos e projetos — DIO
 
 A **Digital Innovation One (DIO)** faz parte da minha jornada de aprendizado. Entre os projetos que estão registrados neste GitHub:
 
@@ -120,7 +120,7 @@ A **Digital Innovation One (DIO)** faz parte da minha jornada de aprendizado. En
 
 > Esta seção apresenta projetos identificados nos repositórios. Não estou indicando bootcamps como concluídos sem confirmação de certificado ou conclusão.
 
-## 🎯 Objetivos
+##  Objetivos
 
 - Evoluir na lógica de programação e na construção de aplicações.
 - Aprimorar conhecimentos de front-end e back-end.
@@ -128,7 +128,7 @@ A **Digital Innovation One (DIO)** faz parte da minha jornada de aprendizado. En
 - Aprender mais sobre APIs, bancos de dados e segurança.
 - Aplicar inteligência artificial para criar soluções úteis.
 
-## 📊 GitHub
+##  GitHub
 
 <div align="center">
 
