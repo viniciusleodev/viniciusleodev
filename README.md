@@ -105,7 +105,17 @@ Também desenvolvo projetos práticos para explorar lógica de programação, in
 
 ## Formação e certificados — DIO
 
-A **Digital Innovation One (DIO)** faz parte da minha jornada de aprendizado. Atualmente, possuo **26 certificados** na plataforma, relacionados à minha formação e evolução na área de tecnologia.
+<div align="center">
+  <a href="https://www.dio.me/">
+    <img src="https://raw.githubusercontent.com/digitalinnovationone/roadmaps/main/assets/logo-dio.svg" alt="Logo da Digital Innovation One (DIO)" width="180">
+  </a>
+  <br>
+  <strong>Digital Innovation One</strong>
+  <br>
+  <sub>26 certificados conquistados na plataforma, como parte da minha jornada de aprendizado em tecnologia.</sub>
+</div>
+
+A DIO faz parte da minha formação contínua, com cursos e experiências práticas na área de tecnologia.
 
 Entre os projetos de estudo registrados neste GitHub:
 
