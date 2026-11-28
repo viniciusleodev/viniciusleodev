@@ -146,7 +146,7 @@ Cursos e experiências práticas que fazem parte da minha jornada de aprendizado
 
 ### Aprendendo. Construindo. Evoluindo.
 
-<sub>Obrigado por visitar meu perfil.</sub>
+<sub>No regrets, I chose this.</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=100&section=footer" alt="Rodapé animado">
 
