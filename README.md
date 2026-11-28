@@ -1,10 +1,12 @@
 <div align="center">
 
-# Vinícius Leonardo
+<img src="https://efg.org.br/images/identidade-visual/logo.png" alt="Logo oficial da Escola do Futuro de Goiás" width="220">
 
-### Desenvolvedor em formação | Desenvolvimento Web • Inteligência Artificial • Sistemas
+### Estudante da Escola do Futuro do Estado de Goiás
 
-Aprendendo na prática, construindo projetos e transformando ideias em soluções digitais.
+**Desenvolvimento Web • Cibersegurança • Frameworks**
+
+Desenvolvedor em formação, aprendendo na prática, construindo projetos e transformando ideias em soluções digitais.
 
 <a href="https://github.com/vinizinkkk-ui">
   <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
@@ -16,12 +18,13 @@ Aprendendo na prática, construindo projetos e transformando ideias em soluçõe
 
 ## Sobre mim
 
-Sou estudante de tecnologia e desenvolvimento, interessado em programação, inteligência artificial, desenvolvimento web e criação de sistemas. Gosto de aprender colocando a mão na massa: desenvolver projetos, testar funcionalidades e resolver problemas reais.
+Sou estudante da **Escola do Futuro do Estado de Goiás**, onde desenvolvo meus conhecimentos em tecnologia com foco em **Desenvolvimento Web, Cibersegurança e Frameworks**. Também estudo programação, inteligência artificial e criação de sistemas. Gosto de aprender colocando a mão na massa: desenvolver projetos, testar funcionalidades e resolver problemas reais.
 
 - Estudando desenvolvimento front-end e back-end.
-- Explorando IA generativa e ferramentas para desenvolvimento.
+- Aprendendo sobre cibersegurança e boas práticas de proteção.
+- Explorando frameworks e ferramentas modernas de desenvolvimento.
 - Criando páginas, aplicações e sistemas web.
-- Aprendendo sobre APIs, bancos de dados, integração de serviços e segurança.
+- Aprendendo sobre APIs, bancos de dados e integração de serviços.
 - Cofundador da **Prospec**, iniciativa voltada ao desenvolvimento de soluções digitais.
 
 ## Tecnologias e ferramentas
@@ -77,31 +80,17 @@ Aplicação para organizar episódios de podcasts por categorias e permitir a bu
 
 **Repositório:** [podcast](https://github.com/vinizinkkk-ui/podcast)
 
-### Gerador de QR Code para e-commerce — DIO
+### Projetos DIO
 
-Projeto de aprendizagem para criar uma ferramenta de geração de QR Codes usando Node.js e organização por dependências e módulos.
+Projetos desenvolvidos durante minha jornada de aprendizado na Digital Innovation One.
 
-**Repositório:** [qr-code](https://github.com/vinizinkkk-ui/qr-code)
-
-### Meu Primeiro Copiloto — DIO
-
-Projeto de exploração de diferentes modos de interação com um copiloto de programação:
-
-- **Ask:** tirar dúvidas e entender o código.
-- **Edit:** modificar trechos existentes.
-- **Plan:** organizar etapas antes de implementar.
-- **Agent:** executar tarefas em diferentes arquivos.
-- **Study:** aprender conceitos de forma guiada.
-
-**Repositório:** [my-first-copilot](https://github.com/vinizinkkk-ui/my-first-copilot)
-
-### Experimentos e outros projetos
-
-Também desenvolvo projetos práticos para explorar lógica de programação, interfaces e aplicações web.
-
-- [fabrica-sites](https://github.com/vinizinkkk-ui/fabrica-sites) — experimentos com páginas e interfaces web.
-- [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) — projeto independente em HTML, CSS, JavaScript, Vite e Three.js.
-- [GREVAL](https://github.com/vinizinkkk-ui) — estudos de sistema para gestão esportiva.
+| Projeto | Conteúdo praticado |
+|---|---|
+| [Gerador de QR Code para e-commerce](https://github.com/vinizinkkk-ui/qr-code) | Node.js, módulos, dependências e geração de QR Code |
+| [Meu Primeiro Copiloto](https://github.com/vinizinkkk-ui/my-first-copilot) | GitHub Copilot, engenharia de prompts e modos de assistência |
+| [Champions League](https://github.com/vinizinkkk-ui/champios) | Projeto web inspirado na competição de futebol |
+| Carrinho Shopee | Projeto prático de carrinho de compras |
+| Mario Kart | Projeto prático inspirado no jogo Mario Kart |
 
 ## Formação e certificados — DIO
 
@@ -117,13 +106,13 @@ Também desenvolvo projetos práticos para explorar lógica de programação, in
 
 A DIO faz parte da minha formação contínua, com cursos e experiências práticas na área de tecnologia.
 
-Entre os projetos de estudo registrados neste GitHub:
+## Experimentos e outros projetos
 
-| Projeto | Conteúdo praticado |
-|---|---|
-| [Gerador de QR Code para e-commerce](https://github.com/vinizinkkk-ui/qr-code) | Node.js, módulos, dependências e geração de QR Code |
-| [Meu Primeiro Copiloto](https://github.com/vinizinkkk-ui/my-first-copilot) | GitHub Copilot, engenharia de prompts e modos de assistência |
-| [Champions League](https://github.com/vinizinkkk-ui/champios) | Projeto web inspirado na competição de futebol, desenvolvido como prática de programação |
+Também desenvolvo projetos práticos para explorar lógica de programação, interfaces e aplicações web.
+
+- [fabrica-sites](https://github.com/vinizinkkk-ui/fabrica-sites) — experimentos com páginas e interfaces web.
+- [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) — projeto independente em HTML, CSS, JavaScript, Vite e Three.js.
+- [GREVAL](https://github.com/vinizinkkk-ui) — estudos de sistema para gestão esportiva.
 
 ## Objetivos
 
