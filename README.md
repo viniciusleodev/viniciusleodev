@@ -32,7 +32,6 @@ Abaixo estão as linguagens principais identificadas pelo GitHub em cada reposit
 | Repositório | Linguagem principal |
 |---|---|
 | [fabrica-sites](https://github.com/vinizinkkk-ui/fabrica-sites) | HTML |
-| [my-first-copilot](https://github.com/vinizinkkk-ui/my-first-copilot) | Não identificada |
 | [qr-code](https://github.com/vinizinkkk-ui/qr-code) | JavaScript |
 | [podcast](https://github.com/vinizinkkk-ui/podcast) | TypeScript |
 | [formula-1](https://github.com/vinizinkkk-ui/formula-1) | TypeScript |
@@ -41,18 +40,14 @@ Abaixo estão as linguagens principais identificadas pelo GitHub em cada reposit
 | [backend](https://github.com/vinizinkkk-ui/backend) | HTML |
 | [vinixin](https://github.com/vinizinkkk-ui/vinixin) | JavaScript |
 | [jogo-roleta-russa](https://github.com/vinizinkkk-ui/jogo-roleta-russa) | JavaScript |
-| [Teste-projeto-sentinela-hospital-HMV](https://github.com/vinizinkkk-ui/Teste-projeto-sentinela-hospital-HMV) | Não identificada |
-| [copacabana-](https://github.com/vinizinkkk-ui/copacabana-) | Não identificada |
 | [copacabana-2](https://github.com/vinizinkkk-ui/copacabana-2) | HTML |
 | [copacabana-3](https://github.com/vinizinkkk-ui/copacabana-3) | HTML |
 | [copacabana-4](https://github.com/vinizinkkk-ui/copacabana-4) | HTML |
 | [project-avak](https://github.com/vinizinkkk-ui/project-avak) | HTML |
 | [vista-mar](https://github.com/vinizinkkk-ui/vista-mar) | HTML |
-| [hospital](https://github.com/vinizinkkk-ui/hospital) | Não identificada |
 | [backend-main2](https://github.com/vinizinkkk-ui/backend-main2) | JavaScript |
 | [back-end-4](https://github.com/vinizinkkk-ui/back-end-4) | JavaScript |
 | [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) | HTML |
-| [habibs](https://github.com/vinizinkkk-ui/habibs) | Não identificada |
 | [habibs-2](https://github.com/vinizinkkk-ui/habibs-2) | HTML |
 | [luli](https://github.com/vinizinkkk-ui/luli) | HTML |
 | [habib](https://github.com/vinizinkkk-ui/habib) | HTML |
@@ -73,58 +68,17 @@ Abaixo estão as linguagens principais identificadas pelo GitHub em cada reposit
 
 ## Projetos em destaque
 
-### Projeto Sentinela — Sistema Hospitalar HMV
-
-Sistema acadêmico de gestão hospitalar, com foco na organização dos processos e setores de um hospital.
-
-- Gestão de pacientes e profissionais por perfis de acesso.
-- Painéis administrativos e profissionais.
-- Consultas, exames, triagem e prontuários.
-- Prescrições e organização de atendimentos.
-- Atendimento por convênio ou particular.
-- Módulo de almoxarifado e controle de estoque.
-
-**Repositórios:** [Sentinella](https://github.com/vinizinkkk-ui/Sentinella) · [Projeto atualizado](https://github.com/vinizinkkk-ui/Projeto-sentinela-final-atualizado)
-
-### Prospec — Estúdio digital independente
-
-Sou cofundador da Prospec, onde trabalhamos com criação de sites, landing pages, sistemas e soluções digitais para negócios.
+- **[Projeto Sentinela — Sistema Hospitalar HMV](https://github.com/vinizinkkk-ui/Sentinella):** sistema acadêmico para gestão hospitalar, com módulos de pacientes, profissionais, consultas e exames.
+- **[Prospec](https://prospect-site-tan.vercel.app/):** iniciativa da qual sou cofundador, focada em sites, landing pages e sistemas para negócios.
+- **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak):** site imobiliário para apresentação de imóveis e contato.
+- **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast):** aplicação para organizar e pesquisar episódios de podcasts.
+- **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1):** projeto com dados relacionados a equipes, pilotos e carros.
 
 <div align="center">
   <a href="https://prospect-site-tan.vercel.app/">
-    <img src="https://raw.githubusercontent.com/vinizinkkk-ui/vinizinkkk-ui/main/assets/prospec-horizontal.svg" alt="Logo horizontal da Prospec" width="650">
+    <img src="https://raw.githubusercontent.com/vinizinkkk-ui/vinizinkkk-ui/main/assets/prospec-horizontal.svg" alt="Logo horizontal da Prospec" width="480">
   </a>
-  <br><br>
-  <strong><a href="https://prospect-site-tan.vercel.app/">Acessar o site oficial da Prospec</a></strong>
 </div>
-
-### AVAK Imóveis — Site imobiliário
-
-Página para apresentação de imóveis, com galeria, informações demonstrativas e contato pelo WhatsApp.
-
-**Repositório:** [project-avak](https://github.com/vinizinkkk-ui/project-avak)
-
-### Podcast Manager
-
-Aplicação para organizar episódios de podcasts por categorias e permitir a busca por nome.
-
-- Listagem de episódios por categoria.
-- Filtro por nome do podcast.
-- API com endpoints para consulta.
-
-**Repositório:** [podcast](https://github.com/vinizinkkk-ui/podcast)
-
-### Projetos DIO
-
-Projetos desenvolvidos durante minha jornada de aprendizado na Digital Innovation One.
-
-| Projeto | Conteúdo praticado |
-|---|---|
-| [Gerador de QR Code para e-commerce](https://github.com/vinizinkkk-ui/qr-code) | Node.js, módulos, dependências e geração de QR Code |
-| [Meu Primeiro Copiloto](https://github.com/vinizinkkk-ui/my-first-copilot) | GitHub Copilot, engenharia de prompts e modos de assistência |
-| [Champions League](https://github.com/vinizinkkk-ui/champios) | Projeto web inspirado na competição de futebol |
-| Carrinho Shopee | Projeto prático de carrinho de compras |
-| Mario Kart | Projeto prático inspirado no jogo Mario Kart |
 
 ## Formação e certificados — DIO
 
@@ -139,14 +93,6 @@ Projetos desenvolvidos durante minha jornada de aprendizado na Digital Innovatio
 </div>
 
 A DIO faz parte da minha formação contínua, com cursos e experiências práticas na área de tecnologia.
-
-## Experimentos e outros projetos
-
-Também desenvolvo projetos práticos para explorar lógica de programação, interfaces e aplicações web.
-
-- [fabrica-sites](https://github.com/vinizinkkk-ui/fabrica-sites) — experimentos com páginas e interfaces web.
-- [engenharia-reversa](https://github.com/vinizinkkk-ui/engenharia-reversa) — projeto independente em HTML, CSS, JavaScript, Vite e Three.js.
-- [GREVAL](https://github.com/vinizinkkk-ui) — estudos de sistema para gestão esportiva.
 
 ## Objetivos
 
