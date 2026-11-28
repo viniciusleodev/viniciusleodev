@@ -123,6 +123,7 @@ Entre os projetos de estudo registrados neste GitHub:
 |---|---|
 | [Gerador de QR Code para e-commerce](https://github.com/vinizinkkk-ui/qr-code) | Node.js, módulos, dependências e geração de QR Code |
 | [Meu Primeiro Copiloto](https://github.com/vinizinkkk-ui/my-first-copilot) | GitHub Copilot, engenharia de prompts e modos de assistência |
+| [Champions League](https://github.com/vinizinkkk-ui/champios) | Projeto web inspirado na competição de futebol, desenvolvido como prática de programação |
 
 ## Objetivos
 
