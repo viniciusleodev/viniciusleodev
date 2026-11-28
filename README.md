@@ -1,18 +1,16 @@
-<table>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/637a7644-20bb-4d7c-b81b-51f5247830b5" alt="Símbolo da Escola do Futuro de Goiás" width="125">
-    </td>
-    <td valign="middle">
-      <h3>Estudante da Escola do Futuro do Estado de Goiás</h3>
-      <strong>Desenvolvimento Web • Cibersegurança • Frameworks</strong>
-      <p>Desenvolvedor em formação, aprendendo na prática, construindo projetos e transformando ideias em soluções digitais.</p>
-      <a href="https://github.com/vinizinkkk-ui">
-        <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+### Estudante da Escola do Futuro do Estado de Goiás
+
+**Desenvolvimento Web • Cibersegurança • Frameworks**
+
+Desenvolvedor em formação, aprendendo na prática, construindo projetos e transformando ideias em soluções digitais.
+
+<a href="https://github.com/vinizinkkk-ui">
+  <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
+</div>
 
 ---
 
