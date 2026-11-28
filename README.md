@@ -1,13 +1,21 @@
 <div align="center">
 
-### Estudante da Escola do Futuro do Estado de Goiás
-
-**Desenvolvimento Web • Cibersegurança • Frameworks**
-
-Desenvolvedor em formação, aprendendo na prática, construindo projetos e transformando ideias em soluções digitais.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:2563EB&height=190&section=header&text=Vinicius%20Leonardo&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20Web%20%7C%20Ciberseguran%C3%A7a%20%7C%20Tecnologia&descAlignY=58&descSize=16" alt="Banner animado de Vinicius Leonardo">
 
 <a href="https://github.com/vinizinkkk-ui">
-  <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Estudante+de+Desenvolvimento+Web;Explorando+Ciberseguran%C3%A7a+e+Frameworks;Criando+projetos+e+solu%C3%A7%C3%B5es+digitais;Aprendendo+evoluindo+um+commit+por+vez" alt="Texto animado: estudante de desenvolvimento web, cibersegurança e tecnologia">
+</a>
+
+<br>
+
+<a href="https://github.com/vinizinkkk-ui">
+  <img src="https://img.shields.io/badge/GitHub-vinizinkkk--ui-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://prospect-site-tan.vercel.app/">
+  <img src="https://img.shields.io/badge/Prospec-Solu%C3%A7%C3%B5es%20digitais-164E63?style=flat-square&logo=vercel&logoColor=white" alt="Prospec">
+</a>
+<a href="https://www.dio.me/">
+  <img src="https://img.shields.io/badge/DIO-26%20certificados-2563EB?style=flat-square&logo=bookstack&logoColor=white" alt="DIO: 26 certificados">
 </a>
 
 </div>
@@ -16,14 +24,58 @@ Desenvolvedor em formação, aprendendo na prática, construindo projetos e tran
 
 ## Sobre mim
 
-Sou estudante da **Escola do Futuro do Estado de Goiás**, onde desenvolvo meus conhecimentos em tecnologia com foco em **Desenvolvimento Web, Cibersegurança e Frameworks**. Também estudo programação, inteligência artificial e criação de sistemas. Gosto de aprender colocando a mão na massa: desenvolver projetos, testar funcionalidades e resolver problemas reais.
+Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvolvimento Web, Cibersegurança e Frameworks**. Aprendo na prática, desenvolvendo projetos, testando funcionalidades e buscando transformar ideias em soluções digitais.
 
 - Estudando desenvolvimento front-end e back-end.
 - Aprendendo sobre cibersegurança e boas práticas de proteção.
-- Explorando frameworks e ferramentas modernas de desenvolvimento.
-- Criando páginas, aplicações e sistemas web.
-- Aprendendo sobre APIs, bancos de dados e integração de serviços.
-- Cofundador da **Prospec**, iniciativa voltada ao desenvolvimento de soluções digitais.
+- Explorando frameworks e ferramentas modernas.
+- Desenvolvendo páginas, aplicações e sistemas web.
+- Estudando APIs, bancos de dados e integração de serviços.
+- Cofundador da **Prospec**, iniciativa de desenvolvimento de soluções digitais.
+
+## Tecnologias e ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,fastapi,mongodb,supabase,git,github&perline=6" alt="Tecnologias: HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, FastAPI, MongoDB, Supabase, Git e GitHub">
+
+</div>
+
+<details>
+<summary><strong>Áreas que estou estudando</strong></summary>
+<br>
+
+- Desenvolvimento web: estrutura, estilos, interfaces e aplicações.
+- Back-end: APIs, rotas, lógica de servidor e integração com bancos de dados.
+- Cibersegurança: autenticação, controle de acesso e proteção de aplicações.
+- Ferramentas: Git, GitHub, Supabase e plataformas de deploy.
+
+</details>
+
+## Projetos em destaque
+
+<div align="center">
+
+<a href="https://github.com/vinizinkkk-ui/Sentinella">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=Sentinella&theme=transparent&hide_border=true" alt="Projeto Sentinela">
+</a>
+<a href="https://github.com/vinizinkkk-ui/project-avak">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=project-avak&theme=transparent&hide_border=true" alt="Projeto AVAK Imóveis">
+</a>
+<a href="https://github.com/vinizinkkk-ui/podcast">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=podcast&theme=transparent&hide_border=true" alt="Podcast Manager">
+</a>
+<a href="https://github.com/vinizinkkk-ui/formula-1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=formula-1&theme=transparent&hide_border=true" alt="API de Fórmula 1">
+</a>
+
+</div>
+
+- **[Projeto Sentinela — Sistema Hospitalar HMV](https://github.com/vinizinkkk-ui/Sentinella):** sistema acadêmico de gestão hospitalar com módulos para profissionais, pacientes, consultas, triagem e estoque.
+- **[Prospec](https://prospect-site-tan.vercel.app/):** iniciativa da qual sou cofundador, focada em sites, landing pages e sistemas.
+- **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak):** site para apresentação de imóveis e contato.
+- **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast):** aplicação para organizar e pesquisar episódios de podcasts.
+- **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1):** projeto com dados relacionados a equipes, pilotos e carros.
 
 ## Linguagens dos principais projetos
 
@@ -35,66 +87,67 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, onde desenvolvo meus 
 | [Fórmula 1](https://github.com/vinizinkkk-ui/formula-1) | TypeScript |
 | [Gerador de QR Code](https://github.com/vinizinkkk-ui/qr-code) | JavaScript |
 
-## Tecnologias e ferramentas
+## Prospec
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,fastapi,mongodb,supabase,git,github&perline=6" alt="Logos das tecnologias: HTML, CSS, JavaScript, TypeScript, React, Node.js, Python, FastAPI, MongoDB, Supabase, Git e GitHub">
+
+<a href="https://prospect-site-tan.vercel.app/">
+  <img src="https://raw.githubusercontent.com/vinizinkkk-ui/vinizinkkk-ui/main/assets/prospec-horizontal.svg" alt="Logo da Prospec" width="390">
+</a>
+
+**Transformando ideias em experiências digitais.**
+
+<a href="https://prospect-site-tan.vercel.app/">
+  <img src="https://img.shields.io/badge/Acessar%20site-prospect--site--tan.vercel.app-164E63?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar site da Prospec">
+</a>
+
 </div>
 
-<p align="center">
-  <sub>Ícones oficiais das tecnologias e ferramentas que estudo, utilizo ou já explorei em projetos.</sub>
-</p>
-
-## Projetos em destaque
-
-- **[Projeto Sentinela — Sistema Hospitalar HMV](https://github.com/vinizinkkk-ui/Sentinella):** sistema acadêmico para gestão hospitalar, com módulos de pacientes, profissionais, consultas e exames.
-- **[Prospec](https://prospect-site-tan.vercel.app/):** iniciativa da qual sou cofundador, focada em sites, landing pages e sistemas para negócios.
-- **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak):** site imobiliário para apresentação de imóveis e contato.
-- **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast):** aplicação para organizar e pesquisar episódios de podcasts.
-- **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1):** projeto com dados relacionados a equipes, pilotos e carros.
+## Formação e certificados
 
 <div align="center">
-  <a href="https://prospect-site-tan.vercel.app/">
-    <img src="https://raw.githubusercontent.com/vinizinkkk-ui/vinizinkkk-ui/main/assets/prospec-horizontal.svg" alt="Logo horizontal da Prospec" width="480">
-  </a>
+
+<a href="https://www.dio.me/">
+  <img src="https://raw.githubusercontent.com/digitalinnovationone/roadmaps/main/assets/logo-dio.svg" alt="Digital Innovation One" width="150">
+</a>
+
+<br>
+
+**26 certificados pela Digital Innovation One (DIO)**
+
+Cursos e experiências práticas que fazem parte da minha jornada de aprendizado em tecnologia.
+
 </div>
 
-## Formação e certificados — DIO
+## Estatísticas do GitHub
 
 <div align="center">
-  <a href="https://www.dio.me/">
-    <img src="https://raw.githubusercontent.com/digitalinnovationone/roadmaps/main/assets/logo-dio.svg" alt="Logo da Digital Innovation One (DIO)" width="180">
-  </a>
-  <br>
-  <strong>Digital Innovation One</strong>
-  <br>
-  <sub>26 certificados conquistados na plataforma, como parte da minha jornada de aprendizado em tecnologia.</sub>
-</div>
 
-A DIO faz parte da minha formação contínua, com cursos e experiências práticas na área de tecnologia.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vinizinkkk-ui&show_icons=true&rank_icon=github&theme=transparent&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinizinkkk-ui&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinizinkkk-ui&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade do GitHub">
+
+</div>
 
 ## Objetivos
 
 - Evoluir na lógica de programação e na construção de aplicações.
 - Aprimorar conhecimentos de front-end e back-end.
 - Desenvolver projetos completos e bem organizados.
-- Aprender mais sobre APIs, bancos de dados e segurança.
-- Aplicar inteligência artificial para criar soluções úteis.
-
-## GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinizinkkk-ui&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinizinkkk-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas">
-  <img height="165" src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" alt="Programador animado trabalhando no computador">
-</div>
+- Aprofundar meus conhecimentos em APIs, bancos de dados e segurança.
+- Aplicar inteligência artificial na criação de soluções úteis.
 
 ---
 
 <div align="center">
 
-### Construindo, aprendendo e evoluindo um projeto de cada vez.
+<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="230" alt="Animação de pessoa programando">
 
-Seja muito bem-vindo ao meu perfil!
+### Aprendendo. Construindo. Evoluindo.
+
+<sub>Obrigado por visitar meu perfil.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=100&section=footer" alt="Rodapé animado">
 
 </div>
