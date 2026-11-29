@@ -114,7 +114,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br>
 
-**26 certificados pela Digital Innovation One (DIO)**
+**32 certificados pela Digital Innovation One (DIO)**
 
 Cursos e experiências práticas que fazem parte da minha jornada de aprendizado em tecnologia.
 
