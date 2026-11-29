@@ -33,7 +33,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 - Estudando APIs, bancos de dados e integração de serviços.
 - Cofundador da **Prospec**, iniciativa de desenvolvimento de soluções digitais.
 
-## Ferramentas e Tecnologias
+## Ferramentas
 
 <div align="center">
 
