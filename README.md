@@ -104,6 +104,25 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 </div>
 
+### Sobre a empresa
+
+A **Prospect** é uma empresa voltada à tecnologia, desenvolvimento e marketing digital. Já estamos oficialmente estabelecidos e, neste momento, trabalhamos na estruturação e organização dos detalhes para fortalecer nossa atuação no mercado.
+
+**Tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.**
+
+### Nossas soluções
+
+- **Desenvolvimento de websites:** criação de sites modernos, funcionais e profissionais.
+- **Landing Pages:** páginas estratégicas para apresentar negócios, atrair clientes e gerar oportunidades.
+- **Sistemas e soluções digitais:** desenvolvimento de ferramentas personalizadas para otimizar processos e operações.
+- **Marketing digital:** estratégias para fortalecer marcas e ampliar sua presença online.
+- **Presença e crescimento digital:** planejamento e estratégias para posicionar empresas no ambiente digital.
+- **Do zero à expansão:** apoiamos negócios desde a estruturação inicial até o crescimento, ajudando a tirar ideias do papel e transformá-las em oportunidades reais.
+
+### Nossa visão
+
+Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para transformar negócios. Nosso objetivo é conectar inovação, desenvolvimento e visão de mercado para criar soluções que impulsionem empresas e gerem novas oportunidades.
+
 ## Formação e certificados
 
 <div align="center">
