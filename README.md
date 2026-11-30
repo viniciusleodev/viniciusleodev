@@ -8,17 +8,6 @@
 
 <br>
 
-<a href="https://github.com/vinizinkkk-ui">
-  <img src="https://img.shields.io/badge/GitHub-Perfil-1F2937?style=flat&logo=github&logoColor=white&labelColor=111827" alt="Acessar GitHub">
-</a>
-&nbsp;
-<a href="https://prospect-site-tan.vercel.app/">
-  <img src="https://img.shields.io/badge/Prospec-Solu%C3%A7%C3%B5es%20digitais-0F766E?style=flat&logo=vercel&logoColor=white&labelColor=134E4A" alt="Acessar Prospec">
-</a>
-&nbsp;
-<a href="https://web.dio.me/certificates">
-  <img src="https://img.shields.io/badge/DIO-32%20certificados-2563EB?style=flat&logo=bookstack&logoColor=white&labelColor=1E3A8A" alt="Ver certificados DIO">
-</a>
 
 </div>
 
@@ -100,9 +89,6 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 **Transformando ideias em experiências digitais.**
 
-<a href="https://prospect-site-tan.vercel.app/">
-  <img src="https://img.shields.io/badge/Conhecer%20a%20Prospec-Acessar%20site-0F766E?style=flat&logo=vercel&logoColor=white&labelColor=134E4A" alt="Conhecer a Prospec">
-</a>
 
 </div>
 
@@ -137,11 +123,41 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 **32 certificados pela Digital Innovation One (DIO)**
 
-Consulte meus certificados diretamente na plataforma DIO.
+Abaixo estão os 32 títulos dos certificados:
 
-<a href="4BAYGNHJ_merged.pdf">
-  <img src="https://img.shields.io/badge/Ver%20certificados-Acessar%20DIO-2563EB?style=flat&logo=bookstack&logoColor=white&labelColor=1E3A8A" alt="Ver certificados na DIO">
-</a>
+1. A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
+2. Aplicações e Impacto da IA no Mundo Atual
+3. Bem-Vindo ao Mundo do Node.js
+4. Bem-vindo à Experiência do seu Bootcamp Jornada para o Futuro
+5. Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas!
+6. Como configurar TypeScript em Projetos Node.js
+7. Criando APIs com Node.js
+8. Criando um Gerador de QR Codes para E-commerces com Node.js
+9. Criando uma Minimal API da Fórmula 1 com Node.js e Fastify
+10. Debugging com Node.js
+11. Fundamentos Node.js
+12. Gerenciando Pacotes com Node
+13. Gerenciando Pacotes no Node.js com NPM
+14. Gerenciando Variáveis de Ambientes com NPM
+15. Gerenciador de Podcasts - API NodeJS com TypeScript e HTTP Module
+16. Inicializando Projetos Node.js
+17. Instalando Ambiente de Desenvolvimento Node.js
+18. Introdução ao desenvolvimento de API
+19. Introdução a TypeScript e Supersets
+20. Introdução ao Node.js
+21. Modularização com EcmaScript Modules
+22. Modularização de Projetos Node.js com CommonJS
+23. Node Modules
+24. NPM Scripts em Node.js
+25. O que são IAs Generativas
+26. Princípios de Desenvolvimento com Inteligência Artificial
+27. Recriando a API da Champions League com Node.js e Express
+28. Simulador de Corridas do Mario Kart com Node.js
+29. Typescript para Devs Node.js
+30. Usando IA como Copiloto para Criar Novas Features no Seu Projeto
+31. Utilizando Copilotos de Desenvolvimento de Software
+32. Carrinho de Compras da Shopee com Node.js
+
 
 </div>
 
