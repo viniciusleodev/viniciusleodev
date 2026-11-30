@@ -111,7 +111,7 @@ A **Prospect** é uma empresa voltada à tecnologia, desenvolvimento e marketing
 
 Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para transformar negócios. Nosso objetivo é conectar inovação, desenvolvimento e visão de mercado para criar soluções que impulsionem empresas e gerem novas oportunidades.
 
-## Formação e certificados
+## Formação / Certificados
 
 <div align="center">
 
