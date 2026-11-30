@@ -123,7 +123,8 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 **32 certificados pela Digital Innovation One (DIO)**
 
-Abaixo estão os 32 títulos dos certificados:
+<details>
+<summary><strong>Ver os 32 certificados</strong></summary>
 
 1. A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
 2. Aplicações e Impacto da IA no Mundo Atual
@@ -157,6 +158,8 @@ Abaixo estão os 32 títulos dos certificados:
 30. Usando IA como Copiloto para Criar Novas Features no Seu Projeto
 31. Utilizando Copilotos de Desenvolvimento de Software
 32. Carrinho de Compras da Shopee com Node.js
+
+</details>
 
 
 </div>
