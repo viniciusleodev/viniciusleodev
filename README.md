@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/PROSPEC-Solu%C3%A7%C3%B5es%20Digitais-164E63?style=for-the-badge&logo=vercel&logoColor=white" alt="Prospec — Soluções Digitais">
 </a>
 <a href="https://www.dio.me/">
-  <img src="https://img.shields.io/badge/DIO-26%20Certificados-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="26 certificados pela DIO">
+  <img src="https://img.shields.io/badge/DIO-32%20Certificados-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="32 certificados pela DIO">
 </a>
 
 </div>
@@ -135,7 +135,51 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 **32 certificados pela Digital Innovation One (DIO)**
 
-Cursos e experiências práticas que fazem parte da minha jornada de aprendizado em tecnologia.
+Cursos, módulos e projetos concluídos nas áreas de desenvolvimento de software, Node.js, TypeScript e inteligência artificial.
+
+<details>
+<summary><strong>Ver os 32 certificados</strong></summary>
+<br>
+
+**Desenvolvimento com Node.js e TypeScript**
+1. Introdução ao desenvolvimento de API
+2. Node Modules
+3. Introdução a TypeScript e Supersets
+4. Modularização de Projetos Node.js com CommonJS
+5. Gerenciando Pacotes no Node.js com NPM
+6. Criando APIs com Node.js
+7. Instalando Ambiente de Desenvolvimento Node.js
+8. Bem-Vindo ao Mundo do Node.js
+9. NPM Scripts em Node.js
+10. Modularização com ECMAScript Modules
+11. Fundamentos Node.js
+12. Gerenciando Pacotes com Node
+13. Inicializando Projetos Node.js
+14. Debugging com Node.js
+15. TypeScript para Devs Node.js
+16. Como configurar TypeScript em Projetos Node.js
+17. Introdução ao Node.js
+18. Gerenciando Variáveis de Ambientes com NPM
+
+**Inteligência Artificial**
+19. A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
+20. Princípios de Desenvolvimento com Inteligência Artificial
+21. Utilizando Copilotos de Desenvolvimento de Software
+22. O que são IAs Generativas
+23. Usando IA como Copiloto para Criar Novas Features no Seu Projeto
+24. Aplicações e Impacto da IA no Mundo Atual
+
+**Projetos práticos**
+25. Criando um Gerador de QR Codes para E-commerces com Node.js
+26. Gerenciador de Podcasts — API Node.js com TypeScript e HTTP Module
+27. Recriando a API da Champions League com Node.js e Express
+28. Carrinho de Compras da Shopee com Node.js
+29. Criando uma Minimal API da Fórmula 1 com Node.js e Fastify
+30. Simulador de Corridas do Mario Kart com Node.js
+31. Bem-vindo à Experiência do seu Bootcamp Jornada para o Futuro
+32. Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas!
+
+</details>
 
 </div>
 
