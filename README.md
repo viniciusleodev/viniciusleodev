@@ -139,17 +139,6 @@ Cursos e experiências práticas que fazem parte da minha jornada de aprendizado
 
 </div>
 
-## Estatísticas do GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vinizinkkk-ui&show_icons=true&rank_icon=github&theme=transparent&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinizinkkk-ui&layout=compact&theme=transparent&hide_border=true" alt="Linguagens mais utilizadas">
-
-
-
-</div>
-
 ## Objetivos
 
 - Evoluir na lógica de programação e na construção de aplicações.
