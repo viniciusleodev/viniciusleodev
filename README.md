@@ -139,7 +139,7 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 Consulte meus certificados diretamente na plataforma DIO.
 
-<a href="https://web.dio.me/certificates">
+<a href="4BAYGNHJ_merged.pdf">
   <img src="https://img.shields.io/badge/Ver%20certificados-Acessar%20DIO-2563EB?style=flat&logo=bookstack&logoColor=white&labelColor=1E3A8A" alt="Ver certificados na DIO">
 </a>
 
