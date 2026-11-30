@@ -14,7 +14,7 @@
 <a href="https://prospect-site-tan.vercel.app/">
   <img src="https://img.shields.io/badge/PROSPEC-Solu%C3%A7%C3%B5es%20Digitais-164E63?style=for-the-badge&logo=vercel&logoColor=white" alt="Prospec — Soluções Digitais">
 </a>
-<a href="https://web.dio.me/users/viniciusleonardo_aquino?tab=achievements">
+<a href="https://web.dio.me/certificates">
   <img src="https://img.shields.io/badge/DIO-32%20Certificados-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="32 certificados pela DIO">
 </a>
 
@@ -127,7 +127,7 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 <div align="center">
 
-<a href="https://web.dio.me/users/viniciusleonardo_aquino?tab=achievements">
+<a href="https://web.dio.me/certificates">
   <img src="https://raw.githubusercontent.com/digitalinnovationone/roadmaps/main/assets/logo-dio.svg" alt="Digital Innovation One" width="150">
 </a>
 
@@ -137,7 +137,7 @@ Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para 
 
 Acesse meu perfil público da DIO para visualizar minhas conquistas e certificados.
 
-<a href="https://web.dio.me/users/viniciusleonardo_aquino?tab=achievements">
+<a href="https://web.dio.me/certificates">
   <img src="https://img.shields.io/badge/Visualizar%20meus%20certificados- DIO-1D4ED8?style=for-the-badge&logo=bookstack&logoColor=white" alt="Visualizar meus certificados na DIO">
 </a>
 
