@@ -22,7 +22,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 - Explorando frameworks e ferramentas modernas.
 - Desenvolvendo páginas, aplicações e sistemas web.
 - Estudando APIs, bancos de dados e integração de serviços.
-- Cofundador da **Prospec**, iniciativa de desenvolvimento de soluções digitais.
+- Cofundador da **Prospect**, iniciativa de desenvolvimento de soluções digitais.
 
 ## Ferramentas
 
@@ -63,7 +63,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 </div>
 
 - **[Projeto Sentinela — Sistema Hospitalar HMV](https://github.com/vinizinkkk-ui/Sentinella):** sistema acadêmico de gestão hospitalar com módulos para profissionais, pacientes, consultas, triagem e estoque.
-- **[Prospec](https://prospect-site-tan.vercel.app/):** iniciativa da qual sou cofundador, focada em sites, landing pages e sistemas.
+- **[Prospect](https://prospect-site-tan.vercel.app/):** iniciativa da qual sou cofundador, focada em sites, landing pages e sistemas.
 - **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak):** site para apresentação de imóveis e contato.
 - **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast):** aplicação para organizar e pesquisar episódios de podcasts.
 - **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1):** projeto com dados relacionados a equipes, pilotos e carros.
@@ -82,34 +82,113 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:2563EB&height=6&section=header" alt="">
+
+<br>
+
 <a href="https://prospect-site-tan.vercel.app">
-  <img src="assets/prospec-horizontal.svg" alt="Logo da Prospec" width="390">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/prospect-horizontal.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/prospect-horizontal-dark.svg">
+    <img src="assets/prospect-horizontal.svg" alt="Logo da Prospect" width="420">
+  </picture>
 </a>
 
+<br>
 
-**Transformando ideias em experiências digitais.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=38BDF8&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+experi%C3%AAncias+digitais;Sites+%E2%80%A2+Landing+Pages+%E2%80%A2+Sistemas+%E2%80%A2+Marketing;Do+zero+%C3%A0+expans%C3%A3o+%F0%9F%9A%80" alt="Transformando ideias em experiências digitais">
 
+<br><br>
+
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visite%20o%20site-prospect-2563EB?style=for-the-badge" alt="Visite o site da Prospect"></a>
+<img src="https://img.shields.io/badge/Status-oficialmente%20estabelecida-164E63?style=for-the-badge" alt="Oficialmente estabelecida">
+<img src="https://img.shields.io/badge/Cofundador-Vinicius%20Leonardo-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Cofundador: Vinicius Leonardo">
 
 </div>
 
-### Sobre a empresa
+<br>
 
-A **Prospect** é uma empresa voltada à tecnologia, desenvolvimento e marketing digital. Já estamos oficialmente estabelecidos e, neste momento, trabalhamos na estruturação e organização dos detalhes para fortalecer nossa atuação no mercado.
+> **A Prospect é uma empresa de tecnologia, desenvolvimento e marketing digital.**
+> Já estamos oficialmente estabelecidos e, neste momento, estruturamos cada detalhe para fortalecer nossa atuação no mercado.
 
-**Tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.**
+### ⚡ Nossas soluções
 
-### Nossas soluções
+<div align="center">
 
-- **Desenvolvimento de websites:** criação de sites modernos, funcionais e profissionais.
-- **Landing Pages:** páginas estratégicas para apresentar negócios, atrair clientes e gerar oportunidades.
-- **Sistemas e soluções digitais:** desenvolvimento de ferramentas personalizadas para otimizar processos e operações.
-- **Marketing digital:** estratégias para fortalecer marcas e ampliar sua presença online.
-- **Presença e crescimento digital:** planejamento e estratégias para posicionar empresas no ambiente digital.
-- **Do zero à expansão:** apoiamos negócios desde a estruturação inicial até o crescimento, ajudando a tirar ideias do papel e transformá-las em oportunidades reais.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🌐</h3>
+      <b>Websites</b><br>
+      <sub>Sites modernos, funcionais e profissionais</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🎯</h3>
+      <b>Landing Pages</b><br>
+      <sub>Páginas estratégicas que atraem clientes e geram oportunidades</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚙️</h3>
+      <b>Sistemas sob medida</b><br>
+      <sub>Ferramentas personalizadas pra otimizar processos</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>📈</h3>
+      <b>Marketing digital</b><br>
+      <sub>Estratégias pra fortalecer marcas e ampliar a presença online</sub>
+    </td>
+    <td align="center">
+      <h3>🧭</h3>
+      <b>Presença digital</b><br>
+      <sub>Planejamento pra posicionar empresas no ambiente digital</sub>
+    </td>
+    <td align="center">
+      <h3>🚀</h3>
+      <b>Do zero à expansão</b><br>
+      <sub>Da estruturação inicial ao crescimento do negócio</sub>
+    </td>
+  </tr>
+</table>
 
-### Nossa visão
+</div>
 
-Acreditamos que a tecnologia e a estratégia são ferramentas fundamentais para transformar negócios. Nosso objetivo é conectar inovação, desenvolvimento e visão de mercado para criar soluções que impulsionem empresas e gerem novas oportunidades.
+### 🛤️ Como trabalhamos
+
+<div align="center">
+
+```
+💡 Ideia  ──►  🧩 Estratégia  ──►  💻 Desenvolvimento  ──►  🚀 Lançamento  ──►  📈 Crescimento
+```
+
+</div>
+
+### 🔭 Nossa visão
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <br>
+      <i>"Acreditamos que tecnologia e estratégia são ferramentas fundamentais para transformar negócios.<br>
+      Nosso objetivo é conectar <b>inovação</b>, <b>desenvolvimento</b> e <b>visão de mercado</b><br>
+      para criar soluções que impulsionem empresas e gerem novas oportunidades."</i>
+      <br><br>
+      <b>— Prospect</b>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Quer%20tirar%20sua%20ideia%20do%20papel%3F-Fale%20com%20a%20Prospect%20%E2%86%92-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Fale com a Prospect"></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:164E63,100:0F172A&height=6&section=footer" alt="">
+
+</div>
 
 ## Formação / Certificados
 
