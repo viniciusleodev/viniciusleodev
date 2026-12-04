@@ -1,104 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
   <g transform="translate(10 10)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="0.0s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="0.0s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="40" height="30" rx="4"/><line x1="4" y1="16" x2="44" y2="16"/><circle cx="10" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><line x1="16" y1="44" x2="32" y2="44"/><line x1="24" y1="38" x2="24" y2="44"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="40" height="30" rx="4"/><line x1="4" y1="16" x2="44" y2="16"/><circle cx="10" cy="12" r="1.2"/><circle cx="15" cy="12" r="1.2"/><line x1="16" y1="44" x2="32" y2="44"/><line x1="24" y1="38" x2="24" y2="44"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Websites</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Websites</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="0.0s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Sites modernos, rápidos</tspan><tspan x="28" y="146">e profissionais</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Sites modernos, rápidos</tspan><tspan x="28" y="146">e profissionais</tspan></text>
   </g>
   <g transform="translate(413 10)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="0.5s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="0.5s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="4"/><line x1="24" y1="24" x2="42" y2="6"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="4"/><line x1="24" y1="24" x2="42" y2="6"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Landing Pages</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Landing Pages</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="0.5s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Páginas que atraem clientes</tspan><tspan x="28" y="146">e geram oportunidades</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Páginas que atraem clientes</tspan><tspan x="28" y="146">e geram oportunidades</tspan></text>
   </g>
   <g transform="translate(816 10)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="1.0s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="1.0s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="7"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2"/><circle cx="24" cy="24" r="14"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="7"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2"/><circle cx="24" cy="24" r="14"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Sistemas sob medida</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Sistemas sob medida</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="1.0s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Ferramentas personalizadas</tspan><tspan x="28" y="146">para otimizar processos</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Ferramentas personalizadas</tspan><tspan x="28" y="146">para otimizar processos</tspan></text>
   </g>
   <g transform="translate(10 210)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="1.5s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="1.5s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,40 16,26 26,32 44,10"/><polyline points="34,10 44,10 44,20"/><line x1="4" y1="44" x2="44" y2="44"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,40 16,26 26,32 44,10"/><polyline points="34,10 44,10 44,20"/><line x1="4" y1="44" x2="44" y2="44"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Marketing digital</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Marketing digital</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="1.5s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Estratégias para fortalecer</tspan><tspan x="28" y="146">marcas e presença online</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Estratégias para fortalecer</tspan><tspan x="28" y="146">marcas e presença online</tspan></text>
   </g>
   <g transform="translate(413 210)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="2.0s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="2.0s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><polygon points="31,17 27,27 17,31 21,21"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><polygon points="31,17 27,27 17,31 21,21"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Presença digital</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Presença digital</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="2.0s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Planejamento para posicionar</tspan><tspan x="28" y="146">empresas no digital</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Planejamento para posicionar</tspan><tspan x="28" y="146">empresas no digital</tspan></text>
   </g>
   <g transform="translate(816 210)">
-    <rect width="373" height="170" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".6"/>
-    <rect width="373" height="170" rx="16" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
+    <rect width="373" height="170" rx="16" fill="#1C1917" stroke="#9A3412" stroke-opacity=".6"/>
+    <rect width="373" height="170" rx="16" fill="none" stroke="#FB923C" stroke-width="2" stroke-dasharray="120 1000" stroke-dashoffset="0" opacity=".9">
       <animate attributeName="stroke-dashoffset" values="0;-1100" dur="6s" begin="2.5s" repeatCount="indefinite"/>
     </rect>
     <g transform="translate(28 28)">
-      <rect width="64" height="64" rx="14" fill="#2563EB" fill-opacity=".15">
+      <rect width="64" height="64" rx="14" fill="#EA580C" fill-opacity=".15">
         <animate attributeName="fill-opacity" values=".15;.35;.15" dur="3s" begin="2.5s" repeatCount="indefinite"/>
       </rect>
-      <g transform="translate(8 8)" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4c8 6 10 16 6 28h-12c-4-12-2-22 6-28z"/><circle cx="24" cy="18" r="4"/><path d="M18 32l-6 6v-10M30 32l6 6v-10M21 38l3 6 3-6"/></g>
+      <g transform="translate(8 8)" fill="none" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4c8 6 10 16 6 28h-12c-4-12-2-22 6-28z"/><circle cx="24" cy="18" r="4"/><path d="M18 32l-6 6v-10M30 32l6 6v-10M21 38l3 6 3-6"/></g>
     </g>
-    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Do zero à expansão</text>
-    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#38BDF8">
+    <text x="112" y="58" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#FAFAF9">Do zero à expansão</text>
+    <rect x="112" y="70" width="40" height="3" rx="1.5" fill="#FB923C">
       <animate attributeName="width" values="40;120;40" dur="3s" begin="2.5s" repeatCount="indefinite"/>
     </rect>
-    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#94A3B8"><tspan x="28" y="122">Da estruturação inicial</tspan><tspan x="28" y="146">ao crescimento do negócio</tspan></text>
+    <text font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" fill="#A8A29E"><tspan x="28" y="122">Da estruturação inicial</tspan><tspan x="28" y="146">ao crescimento do negócio</tspan></text>
   </g>
 </svg>

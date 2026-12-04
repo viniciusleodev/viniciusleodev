@@ -1,18 +1,18 @@
 <div align="center">
 
-<a href="https://prospect-site-tan.vercel.app">
+<a href="https://prospectwork.com.br/">
   <img src="assets/header.svg" width="100%" alt="Vinicius Leonardo — Desenvolvimento Web, Cibersegurança e Cofundador da Prospect">
 </a>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Estudante+de+Desenvolvimento+Web;Explorando+Ciberseguran%C3%A7a+e+Frameworks;Cofundador+da+Prospect;Aprendendo+e+evoluindo+um+commit+por+vez" alt="Texto animado">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=FB923C&center=true&vCenter=true&width=700&lines=Estudante+de+Desenvolvimento+Web;Explorando+Ciberseguran%C3%A7a+e+Frameworks;Cofundador+da+Prospect;Aprendendo+e+evoluindo+um+commit+por+vez" alt="Texto animado">
 
 <br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Site%20da%20Prospect-Acessar-2563EB?style=for-the-badge&labelColor=0F172A" alt="Acessar o site da Prospect"></a>
-<a href="https://github.com/vinizinkkk-ui"><img src="https://img.shields.io/badge/GitHub-Projetos-164E63?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Projetos no GitHub"></a>
-<img src="https://komarev.com/ghpvc/?username=viniciusleodev&label=Visitas&color=2563EB&style=for-the-badge" alt="Visitas ao perfil">
+<a href="https://prospectwork.com.br/"><img src="https://img.shields.io/badge/Site%20da%20Prospect-Acessar-EA580C?style=for-the-badge&labelColor=1C1917" alt="Acessar o site da Prospect"></a>
+<a href="https://github.com/vinizinkkk-ui"><img src="https://img.shields.io/badge/GitHub-Projetos-9A3412?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1917" alt="Projetos no GitHub"></a>
+<img src="https://komarev.com/ghpvc/?username=viniciusleodev&label=Visitas&color=EA580C&style=for-the-badge" alt="Visitas ao perfil">
 
 </div>
 
@@ -30,7 +30,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 - **Cibersegurança** e boas práticas de proteção
 - **Frameworks** e ferramentas modernas
 - **APIs**, **bancos de dados** e integração de serviços
-- Cofundador da **[Prospect](https://prospect-site-tan.vercel.app)**
+- Cofundador da **[Prospect](https://prospectwork.com.br/)**
 
 </td>
 <td width="52%" align="center">
@@ -47,7 +47,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <div align="center">
 
-<a href="https://prospect-site-tan.vercel.app">
+<a href="https://prospectwork.com.br/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/prospect-horizontal.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/prospect-horizontal-dark.svg">
@@ -57,13 +57,13 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=38BDF8&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+experi%C3%AAncias+digitais;Sites+%7C+Landing+Pages+%7C+Sistemas+%7C+Marketing;Do+zero+%C3%A0+expans%C3%A3o" alt="Transformando ideias em experiências digitais">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=FB923C&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+experi%C3%AAncias+digitais;Sites+%7C+Landing+Pages+%7C+Sistemas+%7C+Marketing;Do+zero+%C3%A0+expans%C3%A3o" alt="Transformando ideias em experiências digitais">
 
 <br><br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Visite%20o%20site-Prospect-2563EB?style=for-the-badge&labelColor=0F172A" alt="Visite o site da Prospect"></a>
-<img src="https://img.shields.io/badge/Status-Oficialmente%20estabelecida-164E63?style=for-the-badge&labelColor=0F172A" alt="Oficialmente estabelecida">
-<img src="https://img.shields.io/badge/Cofundador-Vinicius%20Leonardo-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Cofundador: Vinicius Leonardo">
+<a href="https://prospectwork.com.br/"><img src="https://img.shields.io/badge/Visite%20o%20site-Prospect-EA580C?style=for-the-badge&labelColor=1C1917" alt="Visite o site da Prospect"></a>
+<img src="https://img.shields.io/badge/Status-Oficialmente%20estabelecida-9A3412?style=for-the-badge&labelColor=1C1917" alt="Oficialmente estabelecida">
+<img src="https://img.shields.io/badge/Cofundador-Vinicius%20Leonardo-FB923C?style=for-the-badge&labelColor=1C1917" alt="Cofundador: Vinicius Leonardo">
 
 <br><br>
 
@@ -75,7 +75,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 ### Soluções
 
 <div align="center">
-<a href="https://prospect-site-tan.vercel.app">
+<a href="https://prospectwork.com.br/">
   <img src="assets/services.svg" width="100%" alt="Websites, Landing Pages, Sistemas sob medida, Marketing digital, Presença digital e Do zero à expansão">
 </a>
 </div>
@@ -106,7 +106,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Quer%20tirar%20sua%20ideia%20do%20papel%3F-Fale%20com%20a%20Prospect-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Fale com a Prospect"></a>
+<a href="https://prospectwork.com.br/"><img src="https://img.shields.io/badge/Quer%20tirar%20sua%20ideia%20do%20papel%3F-Fale%20com%20a%20Prospect-FB923C?style=for-the-badge&labelColor=1C1917" alt="Fale com a Prospect"></a>
 
 </div>
 
@@ -151,16 +151,16 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 <div align="center">
 
 <a href="https://github.com/vinizinkkk-ui/Sentinella">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=Sentinella&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=2563EB" alt="Projeto Sentinela">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=Sentinella&theme=transparent&hide_border=true&title_color=FB923C&icon_color=EA580C" alt="Projeto Sentinela">
 </a>
 <a href="https://github.com/vinizinkkk-ui/project-avak">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=project-avak&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=2563EB" alt="Projeto AVAK Imóveis">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=project-avak&theme=transparent&hide_border=true&title_color=FB923C&icon_color=EA580C" alt="Projeto AVAK Imóveis">
 </a>
 <a href="https://github.com/vinizinkkk-ui/podcast">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=podcast&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=2563EB" alt="Podcast Manager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=podcast&theme=transparent&hide_border=true&title_color=FB923C&icon_color=EA580C" alt="Podcast Manager">
 </a>
 <a href="https://github.com/vinizinkkk-ui/formula-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=formula-1&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=2563EB" alt="API de Fórmula 1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vinizinkkk-ui&repo=formula-1&theme=transparent&hide_border=true&title_color=FB923C&icon_color=EA580C" alt="API de Fórmula 1">
 </a>
 
 </div>
@@ -169,7 +169,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 | Projeto | Descrição | Linguagem |
 |---|---|:---:|
-| **[Prospect](https://prospect-site-tan.vercel.app)** | Site da empresa da qual sou cofundador: sites, landing pages e sistemas | Web |
+| **[Prospect](https://prospectwork.com.br/)** | Site da empresa da qual sou cofundador: sites, landing pages e sistemas | Web |
 | **[Sentinela — HMV](https://github.com/vinizinkkk-ui/Sentinella)** | Gestão hospitalar com profissionais, pacientes, consultas, triagem e estoque | HTML |
 | **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak)** | Site para apresentação de imóveis e contato | HTML |
 | **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast)** | API para organizar e pesquisar episódios de podcasts | TypeScript |
@@ -188,8 +188,8 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Certificados-32-2563EB?style=for-the-badge&labelColor=0F172A" alt="32 certificados">
-<img src="https://img.shields.io/badge/Foco-Node.js%20%7C%20TypeScript%20%7C%20IA-164E63?style=for-the-badge&labelColor=0F172A" alt="Foco: Node.js, TypeScript e IA">
+<img src="https://img.shields.io/badge/Certificados-32-EA580C?style=for-the-badge&labelColor=1C1917" alt="32 certificados">
+<img src="https://img.shields.io/badge/Foco-Node.js%20%7C%20TypeScript%20%7C%20IA-9A3412?style=for-the-badge&labelColor=1C1917" alt="Foco: Node.js, TypeScript e IA">
 
 </div>
 
@@ -250,7 +250,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 ## Objetivos
 
-- [x] Cofundar uma empresa de tecnologia — **[Prospect](https://prospect-site-tan.vercel.app)**
+- [x] Cofundar uma empresa de tecnologia — **[Prospect](https://prospectwork.com.br/)**
 - [x] Concluir 30+ cursos na DIO
 - [ ] Evoluir na lógica de programação e na construção de aplicações
 - [ ] Aprimorar front-end e back-end com projetos completos e bem organizados
@@ -267,8 +267,8 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br><br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Conhe%C3%A7a%20a%20Prospect-prospect--site--tan.vercel.app-2563EB?style=flat-square&labelColor=0F172A" alt="Conheça a Prospect"></a>
+<a href="https://prospectwork.com.br/"><img src="https://img.shields.io/badge/Conhe%C3%A7a%20a%20Prospect-prospectwork.com.br-EA580C?style=flat-square&labelColor=1C1917" alt="Conheça a Prospect"></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=120&section=footer" alt="Rodapé animado">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,50:9A3412,100:1C1917&height=120&section=footer" alt="Rodapé animado">
 
 </div>
