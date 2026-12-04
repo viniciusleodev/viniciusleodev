@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+  <rect width="1200" height="200" rx="16" fill="#0F172A" stroke="#164E63" stroke-opacity=".5"/>
+  <line x1="120" y1="62" x2="1080" y2="62" stroke="#164E63" stroke-width="2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" values="0;-28" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <line x1="120" y1="62" x2="120" y2="62" stroke="#38BDF8" stroke-width="3">
+    <animate attributeName="x2" values="120;1080;1080;120" keyTimes="0;.8;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </line>
+  
+  <circle cx="120" cy="62" r="30" fill="#0F172A" stroke="#164E63" stroke-width="2"/>
+  <circle cx="120" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.000;0.080;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+    <animate attributeName="r" values="30;30;48;48" keyTimes="0;0.000;0.150;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.000;0.001;0.150;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="120" y="68" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" font-weight="700" fill="#38BDF8">01</text>
+  <text x="120" y="128" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Ideia</text>
+  <text x="120" y="154" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#94A3B8">Entender o negócio</text>
+  <circle cx="360" cy="62" r="30" fill="#0F172A" stroke="#164E63" stroke-width="2"/>
+  <circle cx="360" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.200;0.280;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="360" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+    <animate attributeName="r" values="30;30;48;48" keyTimes="0;0.200;0.350;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.200;0.201;0.350;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="360" y="68" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" font-weight="700" fill="#38BDF8">02</text>
+  <text x="360" y="128" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Estratégia</text>
+  <text x="360" y="154" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#94A3B8">Planejar a solução</text>
+  <circle cx="600" cy="62" r="30" fill="#0F172A" stroke="#164E63" stroke-width="2"/>
+  <circle cx="600" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.400;0.480;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+    <animate attributeName="r" values="30;30;48;48" keyTimes="0;0.400;0.550;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.400;0.401;0.550;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="68" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" font-weight="700" fill="#38BDF8">03</text>
+  <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Desenvolvimento</text>
+  <text x="600" y="154" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#94A3B8">Construir com qualidade</text>
+  <circle cx="840" cy="62" r="30" fill="#0F172A" stroke="#164E63" stroke-width="2"/>
+  <circle cx="840" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.600;0.680;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="840" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+    <animate attributeName="r" values="30;30;48;48" keyTimes="0;0.600;0.750;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.600;0.601;0.750;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="840" y="68" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" font-weight="700" fill="#38BDF8">04</text>
+  <text x="840" y="128" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Lançamento</text>
+  <text x="840" y="154" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#94A3B8">Colocar no ar</text>
+  <circle cx="1080" cy="62" r="30" fill="#0F172A" stroke="#164E63" stroke-width="2"/>
+  <circle cx="1080" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.800;0.880;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="62" r="30" fill="none" stroke="#38BDF8" stroke-width="2" opacity="0">
+    <animate attributeName="r" values="30;30;48;48" keyTimes="0;0.800;0.950;1" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.800;0.801;0.950;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1080" y="68" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" font-weight="700" fill="#38BDF8">05</text>
+  <text x="1080" y="128" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Crescimento</text>
+  <text x="1080" y="154" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="15" fill="#94A3B8">Evoluir junto</text>
+  <circle cx="120" cy="62" r="6" fill="#FFFFFF">
+    <animate attributeName="cx" values="120;1080;1080;120" keyTimes="0;.8;.95;1" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,14 +1,16 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:2563EB&height=220&section=header&text=Vinicius%20Leonardo&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvimento%20Web%20%E2%80%A2%20Ciberseguran%C3%A7a%20%E2%80%A2%20Cofundador%20da%20Prospect&descAlignY=56&descSize=17&animation=fadeIn" alt="Banner de Vinicius Leonardo">
-
 <a href="https://prospect-site-tan.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Estudante+de+Desenvolvimento+Web;Explorando+Ciberseguran%C3%A7a+e+Frameworks;Cofundador+da+Prospect+%F0%9F%9A%80;Aprendendo+e+evoluindo+um+commit+por+vez" alt="Texto animado">
+  <img src="assets/header.svg" width="100%" alt="Vinicius Leonardo — Desenvolvimento Web, Cibersegurança e Cofundador da Prospect">
 </a>
 
-<br><br>
+<br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Site%20da%20Prospect-Acessar-2563EB?style=for-the-badge&labelColor=0F172A" alt="Acessar o site da Prospect"></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Estudante+de+Desenvolvimento+Web;Explorando+Ciberseguran%C3%A7a+e+Frameworks;Cofundador+da+Prospect;Aprendendo+e+evoluindo+um+commit+por+vez" alt="Texto animado">
+
+<br>
+
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Site%20da%20Prospect-Acessar-2563EB?style=for-the-badge&labelColor=0F172A" alt="Acessar o site da Prospect"></a>
 <a href="https://github.com/vinizinkkk-ui"><img src="https://img.shields.io/badge/GitHub-Projetos-164E63?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="Projetos no GitHub"></a>
 <img src="https://komarev.com/ghpvc/?username=viniciusleodev&label=Visitas&color=2563EB&style=for-the-badge" alt="Visitas ao perfil">
 
@@ -16,38 +18,34 @@
 
 <br>
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="48%" valign="top">
 
 Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvolvimento Web, Cibersegurança e Frameworks**. Aprendo na prática: desenvolvo projetos, testo funcionalidades e transformo ideias em soluções digitais.
 
-- 🌐 Estudando desenvolvimento **front-end** e **back-end**
-- 🔐 Aprendendo **cibersegurança** e boas práticas de proteção
-- 🧩 Explorando **frameworks** e ferramentas modernas
-- 🗄️ Estudando **APIs**, **bancos de dados** e integração de serviços
-- 🚀 Cofundador da **[Prospect](https://prospect-site-tan.vercel.app)**, empresa de tecnologia, desenvolvimento e marketing digital
+- Desenvolvimento **front-end** e **back-end**
+- **Cibersegurança** e boas práticas de proteção
+- **Frameworks** e ferramentas modernas
+- **APIs**, **bancos de dados** e integração de serviços
+- Cofundador da **[Prospect](https://prospect-site-tan.vercel.app)**
 
 </td>
-<td width="38%" align="center">
+<td width="52%" align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212751818-13da6fd2-27ca-45c4-9c64-3940ccfa6fd3.gif" width="240" alt="Animação de pessoa programando">
+<img src="assets/terminal.svg" width="100%" alt="Janela de código animada com informações sobre mim">
 
 </td>
 </tr>
 </table>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-<!-- ============================== PROSPECT ============================== -->
+## Prospect
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:2563EB&height=4&section=header" alt="">
-
-<br><br>
 
 <a href="https://prospect-site-tan.vercel.app">
   <picture>
@@ -59,11 +57,11 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=38BDF8&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+experi%C3%AAncias+digitais;Sites+%E2%80%A2+Landing+Pages+%E2%80%A2+Sistemas+%E2%80%A2+Marketing;Do+zero+%C3%A0+expans%C3%A3o+%F0%9F%9A%80" alt="Transformando ideias em experiências digitais">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=700&color=38BDF8&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+experi%C3%AAncias+digitais;Sites+%7C+Landing+Pages+%7C+Sistemas+%7C+Marketing;Do+zero+%C3%A0+expans%C3%A3o" alt="Transformando ideias em experiências digitais">
 
 <br><br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Visite%20o%20site-Prospect-2563EB?style=for-the-badge&labelColor=0F172A" alt="Visite o site da Prospect"></a>
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Visite%20o%20site-Prospect-2563EB?style=for-the-badge&labelColor=0F172A" alt="Visite o site da Prospect"></a>
 <img src="https://img.shields.io/badge/Status-Oficialmente%20estabelecida-164E63?style=for-the-badge&labelColor=0F172A" alt="Oficialmente estabelecida">
 <img src="https://img.shields.io/badge/Cofundador-Vinicius%20Leonardo-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Cofundador: Vinicius Leonardo">
 
@@ -74,60 +72,21 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 </div>
 
-### ⚡ Soluções
+### Soluções
 
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🌐</h3>
-      <b>Websites</b><br>
-      <sub>Sites modernos, rápidos e profissionais</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>🎯</h3>
-      <b>Landing Pages</b><br>
-      <sub>Páginas estratégicas que atraem clientes e geram oportunidades</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>⚙️</h3>
-      <b>Sistemas sob medida</b><br>
-      <sub>Ferramentas personalizadas para otimizar processos</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>📈</h3>
-      <b>Marketing digital</b><br>
-      <sub>Estratégias para fortalecer marcas e ampliar a presença online</sub>
-    </td>
-    <td align="center">
-      <h3>🧭</h3>
-      <b>Presença digital</b><br>
-      <sub>Planejamento para posicionar empresas no ambiente digital</sub>
-    </td>
-    <td align="center">
-      <h3>🚀</h3>
-      <b>Do zero à expansão</b><br>
-      <sub>Da estruturação inicial ao crescimento do negócio</sub>
-    </td>
-  </tr>
-</table>
-
+<a href="https://prospect-site-tan.vercel.app">
+  <img src="assets/services.svg" width="100%" alt="Websites, Landing Pages, Sistemas sob medida, Marketing digital, Presença digital e Do zero à expansão">
+</a>
 </div>
 
-### 🛤️ Como trabalhamos
+### Como trabalhamos
 
 <div align="center">
-
-| 💡 Ideia | ➜ | 🧩 Estratégia | ➜ | 💻 Desenvolvimento | ➜ | 🚀 Lançamento | ➜ | 📈 Crescimento |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Entender o negócio | | Planejar a solução | | Construir com qualidade | | Colocar no ar | | Evoluir junto |
-
+  <img src="assets/process.svg" width="100%" alt="Ideia, Estratégia, Desenvolvimento, Lançamento e Crescimento">
 </div>
 
-### 🔭 Visão
+### Visão
 
 <div align="center">
 
@@ -147,17 +106,13 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Quer%20tirar%20sua%20ideia%20do%20papel%3F-Fale%20com%20a%20Prospect%20%E2%86%92-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Fale com a Prospect"></a>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:164E63,100:0F172A&height=4&section=footer" alt="">
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Quer%20tirar%20sua%20ideia%20do%20papel%3F-Fale%20com%20a%20Prospect-38BDF8?style=for-the-badge&labelColor=0F172A" alt="Fale com a Prospect"></a>
 
 </div>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 <div align="center">
 
@@ -179,7 +134,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 </div>
 
 <details>
-<summary><strong>📚 Áreas que estou estudando</strong></summary>
+<summary><strong>Áreas que estou estudando</strong></summary>
 <br>
 
 - **Desenvolvimento web:** estrutura, estilos, interfaces e aplicações.
@@ -189,9 +144,9 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 </details>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <div align="center">
 
@@ -214,16 +169,16 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 | Projeto | Descrição | Linguagem |
 |---|---|:---:|
-| 🚀 **[Prospect](https://prospect-site-tan.vercel.app)** | Site da empresa da qual sou cofundador: sites, landing pages e sistemas | Web |
-| 🏥 **[Sentinela — HMV](https://github.com/vinizinkkk-ui/Sentinella)** | Gestão hospitalar com profissionais, pacientes, consultas, triagem e estoque | HTML |
-| 🏠 **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak)** | Site para apresentação de imóveis e contato | HTML |
-| 🎙️ **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast)** | API para organizar e pesquisar episódios de podcasts | TypeScript |
-| 🏎️ **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1)** | Dados de equipes, pilotos e carros | TypeScript |
-| 🔳 **[Gerador de QR Code](https://github.com/vinizinkkk-ui/qr-code)** | Gerador de QR Codes e senhas para e-commerces | JavaScript |
+| **[Prospect](https://prospect-site-tan.vercel.app)** | Site da empresa da qual sou cofundador: sites, landing pages e sistemas | Web |
+| **[Sentinela — HMV](https://github.com/vinizinkkk-ui/Sentinella)** | Gestão hospitalar com profissionais, pacientes, consultas, triagem e estoque | HTML |
+| **[AVAK Imóveis](https://github.com/vinizinkkk-ui/project-avak)** | Site para apresentação de imóveis e contato | HTML |
+| **[Podcast Manager](https://github.com/vinizinkkk-ui/podcast)** | API para organizar e pesquisar episódios de podcasts | TypeScript |
+| **[API de Fórmula 1](https://github.com/vinizinkkk-ui/formula-1)** | Dados de equipes, pilotos e carros | TypeScript |
+| **[Gerador de QR Code](https://github.com/vinizinkkk-ui/qr-code)** | Gerador de QR Codes e senhas para e-commerces | JavaScript |
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🎓 Formação e certificados
+## Formação e certificados
 
 <div align="center">
 
@@ -239,10 +194,10 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 </div>
 
 <details>
-<summary><strong>📜 Ver os 32 certificados da DIO</strong></summary>
+<summary><strong>Ver os 32 certificados da DIO</strong></summary>
 <br>
 
-**🟢 Node.js e APIs**
+**Node.js e APIs**
 
 1. Bem-Vindo ao Mundo do Node.js
 2. Introdução ao Node.js
@@ -260,13 +215,13 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 14. Introdução ao desenvolvimento de API
 15. Criando APIs com Node.js
 
-**🔷 TypeScript**
+**TypeScript**
 
 16. Introdução a TypeScript e Supersets
 17. Como configurar TypeScript em Projetos Node.js
 18. Typescript para Devs Node.js
 
-**🛠️ Projetos práticos**
+**Projetos práticos**
 
 19. Gerenciador de Podcasts - API NodeJS com TypeScript e HTTP Module
 20. Criando uma Minimal API da Fórmula 1 com Node.js e Fastify
@@ -275,7 +230,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 23. Simulador de Corridas do Mario Kart com Node.js
 24. Carrinho de Compras da Shopee com Node.js
 
-**🤖 Inteligência Artificial**
+**Inteligência Artificial**
 
 25. A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
 26. Aplicações e Impacto da IA no Mundo Atual
@@ -284,16 +239,16 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 29. Usando IA como Copiloto para Criar Novas Features no Seu Projeto
 30. Utilizando Copilotos de Desenvolvimento de Software
 
-**🎒 Bootcamp**
+**Bootcamp**
 
 31. Bem-vindo à Experiência do seu Bootcamp Jornada para o Futuro
 32. Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas!
 
 </details>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## 🎯 Objetivos
+## Objetivos
 
 - [x] Cofundar uma empresa de tecnologia — **[Prospect](https://prospect-site-tan.vercel.app)**
 - [x] Concluir 30+ cursos na DIO
@@ -312,7 +267,7 @@ Sou estudante da **Escola do Futuro do Estado de Goiás**, com foco em **Desenvo
 
 <br><br>
 
-<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20Conhe%C3%A7a%20a%20Prospect-prospect--site--tan.vercel.app-2563EB?style=flat-square&labelColor=0F172A" alt="Conheça a Prospect"></a>
+<a href="https://prospect-site-tan.vercel.app"><img src="https://img.shields.io/badge/Conhe%C3%A7a%20a%20Prospect-prospect--site--tan.vercel.app-2563EB?style=flat-square&labelColor=0F172A" alt="Conheça a Prospect"></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:164E63,100:0F172A&height=120&section=footer" alt="Rodapé animado">
 
